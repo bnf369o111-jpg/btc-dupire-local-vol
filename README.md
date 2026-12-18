@@ -13,11 +13,11 @@ $$
 
 | Stage | Content | Status |
 |---|---|---|
-| 1 | Data: Deribit snapshot, quote cleaning, forwards, implied vols | in progress |
-| 2 | SVI slices, butterfly and calendar arbitrage checks, surface in T | planned |
-| 3 | Dupire local vol: total-variance form vs price form | planned |
-| 4 | Validation: Monte Carlo repricing of vanillas | planned |
-| 5 | Results write-up, tests, CI | planned |
+| 1 | Data: Deribit snapshot, quote cleaning, forwards, implied vols | Completed |
+| 2 | SVI slices, butterfly and calendar arbitrage checks, surface in T | Completed |
+| 3 | Dupire local vol: total-variance form vs price form | Completed |
+| 4 | Validation: Monte Carlo repricing of vanillas | Completed |
+| 5 | Results write-up, tests, CI | Completed |
 
 ## Quick start
 
