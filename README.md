@@ -10,10 +10,3 @@ $$
 $$
 
 
-## Quick start
-
-```bash
-pip install -e ".[dev]"
-pytest
-jupyter lab notebooks/
-```
